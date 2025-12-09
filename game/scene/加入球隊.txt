@@ -1,0 +1,18 @@
+miniAvatar:none;
+playEffect:熱血.mp3 -volume=5;
+intro:陳昊買了全新球鞋後|決定去參加排球校隊的甄選... -userForward -fontSize=medium -backgroundColor=rgba(48, 64, 94, 1) -fontColor=rgba(230, 230, 230, 1) -animation=slideIn -delayTime=1500;
+changeBg:甄選.png;
+changeBg:none;
+intro:輪到陳昊進行測試 -userForward -fontSize=medium -backgroundColor=rgba(153, 168, 209, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+setTextbox:hide;
+playVideo:校隊甄選.mp4 -skipOff;
+intro:接著，隊長看見了他的運動天賦 -userForward -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+playVideo:隊長真發現.mp4 -skipOff;
+intro:就這樣，在隊長發現陳昊的天賦後，|並安排一場友誼賽， -userForward -fontSize=medium -backgroundColor=rgba(124, 214, 222, 1) -fontColor=rgba(255, 255, 255, 1) -animation=pixelateEffect -delayTime=1500;
+intro:而這....|也是陳昊的初登板 -userForward -fontSize=medium -backgroundColor=rgba(84, 213, 222, 1) -fontColor=rgba(250, 250, 250, 1) -animation=pixelateEffect -delayTime=1500;
+changeBg:初登板練習賽.png;
+setTextbox:on;
+:面對第一次上場，初登板練習賽，你會想打哪一個位置 ？;
+choose:攻擊手？強力扣球擔任隊上的得分要角:選擇攻擊手.txt|防守員？隊伍的守護神，守住敵方的每一顆進攻！:選擇自由球員.txt;
+setTextbox:hide;
+bgm:none;

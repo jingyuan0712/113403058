@@ -1,0 +1,3 @@
+playVideo:藍色球鞋.mp4;
+changeBg:none;
+changeScene:加入球隊.txt;

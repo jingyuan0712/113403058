@@ -1,0 +1,5 @@
+setTextbox:hide;
+intro:某天放學，|陳昊決定來到在學校旁的一間排球店|來為校隊甄選購入人生第一雙排球鞋 -fontSize=medium -backgroundColor=rgba(43, 185, 207, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+changeBg:IMG_0527.jpg -next;
+choose:手上這雙藍色球鞋:藍色球鞋.txt|牆上那雙火紅如火焰的球鞋:紅色球鞋.txt;
+bgm:none;

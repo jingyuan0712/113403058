@@ -1,0 +1,13 @@
+bgm:書快.mp3 -volume=55;
+intro:比賽的勝利讓體育館沸騰|但真正的改變發生在之後... -userForward -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+intro:走出場館的那一刻|陳昊忽然明白—— -userForward -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+intro:排球不只是比賽|而是讓他知道自己「想成為誰」的答案 -userForward -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+intro:他在汗水與壓力之中找到方向|在隊友的信任裡重新站穩 -userForward -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+intro:也在那場勝利後確定了自己的目標：|「不逃避、不放棄，用每一次努力走向更好的自己。」 -userForward -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+intro:生活仍然平凡，但他已經不再迷惘。|因為他知道，前方的路該往哪裡走。|陳昊找到了屬於自己的目標——|而人生，也從這裡真正開始。 -userForward -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+intro:排球讓陳昊找到人生意義 -userForward -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+intro:也讓他繼續...|躍向青春！ -userForward -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+changeBg:封面排球館.jpg;
+changeBg: 选择背景图片;
+changeBg:none;
+end;

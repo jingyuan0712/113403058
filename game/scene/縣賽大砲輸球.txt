@@ -1,0 +1,4 @@
+bgm:none;
+changeBg:none;
+setTextbox:hide;
+miniAvatar:none;

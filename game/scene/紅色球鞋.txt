@@ -1,0 +1,4 @@
+playVideo:選紅球鞋.mp4;
+playVideo:結帳紅球鞋.mp4;
+changeBg:none;
+changeScene:加入球隊.txt;

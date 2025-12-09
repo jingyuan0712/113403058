@@ -1,0 +1,9 @@
+Game_name:期末專案;
+Game_key:459adee6e1a1cc4;
+Title_img:帥.09.17.png;
+Title_bgm:片頭熱血.mp3;
+Textbox_theme:imss;
+Default_Language:zh_TW;
+Package_name:;
+Description:;
+Game_Logo:封面排球館.jpg|2323.png|六人3.png|隊長.42.24.png|黑幕.46.13.png;
